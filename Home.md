@@ -48,7 +48,7 @@ Welcome to the Modelagem-de-Software wiki!
 
 ### Fluxos secundários
 
-* Caso não existam candidatos cadastrados, exibe mensagem de aviso.
+* Caso não existam candidatos cadastrados e/ou não tenha candidato correspondente ao número digitado, exibe mensagem de aviso.
 
 ## UC-04
 
