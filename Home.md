@@ -64,7 +64,9 @@ Welcome to the Modelagem-de-Software wiki!
 
 ### Fluxos secundários
 
-* Dados inválidos ou eleitor já cadastrado.
+*Rejeita CPF já Cadastrado.
+
+*Nega cadastro caso haja dados inválidos ou incompletos.
 
 ## UC-05
 
