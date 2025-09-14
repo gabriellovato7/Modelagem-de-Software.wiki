@@ -64,9 +64,9 @@ Welcome to the Modelagem-de-Software wiki!
 
 ### Fluxos secundários
 
-*Rejeita CPF já Cadastrado.
+* Rejeita CPF já Cadastrado.
 
-*Nega cadastro caso haja dados inválidos ou incompletos.
+* Nega cadastro caso haja dados inválidos ou incompletos.
 
 ## UC-05
 
@@ -80,7 +80,7 @@ Welcome to the Modelagem-de-Software wiki!
 
 ### Fluxos secundários
 
-* Dados inválidos ou candidato já cadastrado.
+* Rejeita caso o número de candidato já esta em uso.
 
 ## UC-06
 
@@ -96,7 +96,7 @@ Welcome to the Modelagem-de-Software wiki!
 
 ### Fluxos secundários
 
-* UEv já cadastrada, erro no cadastro.
+* UEv já cadastrada na mesma ou em outra EUg, erro no cadastro.
 
 ## UC-07
 
@@ -124,7 +124,8 @@ Welcome to the Modelagem-de-Software wiki!
 
 ### Fluxos secundários
 
-* Caso não existam votos, exibe aviso.
+* Caso não existam votos ou tenham inconsistências, exibe aviso.
+* UEv ainda não transmitiu votos, relatório incompleto
 
 
 
