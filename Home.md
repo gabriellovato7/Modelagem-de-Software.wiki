@@ -3,7 +3,7 @@ Welcome to the Modelagem-de-Software wiki!
 # Diagrama de casos de uso
 ![casos de uso](https://github.com/user-attachments/assets/fe49e3df-cc78-4914-9151-f0f527c7cd3f)
 
-## UC-01
+## UC-01 Votar
 
 ## Ator: Eleitor
 
@@ -11,9 +11,11 @@ Welcome to the Modelagem-de-Software wiki!
 
 * Eleitor acessa o sistema.
 
-* Seleciona candidatos.
+* Eleitor seleciona candidatos.
 
-* Inclui envio do voto para a UEv (UC-02).
+* Sistema exibe lista dos candidatos escolhidos (UC-03).
+
+* Voto é enviado para a UEV (UC-02).
 
 ### Fluxos secundários:
 
@@ -21,7 +23,7 @@ Welcome to the Modelagem-de-Software wiki!
 
 * Validação de elegibilidade ou erros no sistema de votação.
 
-## UC-02
+## UC-02 Enviar voto para UEV
 
 ## Ator: Eleitor
 
@@ -29,13 +31,15 @@ Welcome to the Modelagem-de-Software wiki!
 
 * Recebe o voto do UC-01.
 
-* Envia voto para a UEv correspondente.
+* UEV valida e registra voto.
+
+* Envia voto para a UEV correspondente.
 
 ### Fluxos secundários
 
-* Caso a UEv não esteja cadastrada, inclui UC-06 (Cadastrar UEv para UEG).
+* Caso a UEV não esteja cadastrada, inclui UC-06 (Cadastrar UEV para UEG).
 
-## UC-03
+## UC-03 Exibir informações dos candidatos
 
 ## Ator: Urna
 
@@ -45,12 +49,11 @@ Welcome to the Modelagem-de-Software wiki!
 
 * Sistema exibe informações dos candidatos.
 
-
 ### Fluxos secundários
 
 * Caso não existam candidatos cadastrados e/ou não tenha candidato correspondente ao número digitado, exibe mensagem de aviso.
 
-## UC-04
+## UC-04 Cadastrar Eleitor
 
 ## Ator: API de cadastro
 
@@ -58,7 +61,9 @@ Welcome to the Modelagem-de-Software wiki!
 
 * API envia dados do eleitor.
 
-* Sistema cadastra eleitor.
+* Valida unicidade dos dados.
+
+*Sistema cadastra eleitor.
 
 * Permite que UC-01 (Votar) seja executado.
 
@@ -68,7 +73,7 @@ Welcome to the Modelagem-de-Software wiki!
 
 * Nega cadastro caso haja dados inválidos ou incompletos.
 
-## UC-05
+## UC-05 Cadastrar Candidato
 
 ## Ator: API de cadastro
 
@@ -76,13 +81,17 @@ Welcome to the Modelagem-de-Software wiki!
 
 * API envia dados do candidato.
 
+* Sistema valida consistência com cargo e número.
+
 * Sistema cadastra candidato.
 
 ### Fluxos secundários
 
 * Rejeita caso o número de candidato já esta em uso.
 
-## UC-06
+* Rejeita caso candidato já esteja cadastrado em um cargo.
+
+## UC-06 Cadastrar a UEV para uma UEG
 
 ## Ator: Administrador
 
@@ -90,15 +99,15 @@ Welcome to the Modelagem-de-Software wiki!
 
 * Administrador seleciona UEG.
 
-* Cadastra a UEv correspondente.
+* Cadastra a UEV correspondente.
 
 * Permite envio de votos (UC-02).
 
 ### Fluxos secundários
 
-* UEv já cadastrada na mesma ou em outra EUg, erro no cadastro.
+* UEV já cadastrada na mesma ou em outra EUG, erro no cadastro.
 
-## UC-07
+## UC-07 Gerenciar as eleições
 
 ## Ator: Administrador
 
@@ -112,13 +121,13 @@ Welcome to the Modelagem-de-Software wiki!
 
 * Validações de datas e duplicidade de eleições.
 
-## UC-08
+## UC-08 Consultar votos por UEV e UEG
 
 ## Ator: Administrador
 
 ### Fluxo principal
 
-* Administrador seleciona UEv ou UEG.
+* Administrador seleciona UEV ou UEG.
 
 * Sistema exibe votos consolidados.
 
