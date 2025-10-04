@@ -145,26 +145,16 @@ Welcome to the Modelagem-de-Software wiki!
 # Diagrama de Sequencia
 
 * UC-01 Votar
-<img width="494" height="573" alt="image" src="https://github.com/user-attachments/assets/e22983a5-fee8-4a0f-a264-79eb3f444481" />
+<img width="665" height="745" alt="image" src="https://github.com/user-attachments/assets/9a7f2ea4-ac2b-444d-a9ff-c7807df428bf" />
 
+* UC-02 Cadastrar Eleitor
+<img width="594" height="505" alt="image" src="https://github.com/user-attachments/assets/d9eb75c5-ef90-484e-a3c9-a3dd3a5314dd" />
 
-* UC-02 Enviar voto para UEV
-<img width="569" height="317" alt="image" src="https://github.com/user-attachments/assets/85dde473-28d6-4d62-b5fb-6582ac204b44" />
+* UC-03 Cadastrar Candidato
+<img width="649" height="554" alt="image" src="https://github.com/user-attachments/assets/63a0787d-875e-446b-a546-9c9fa3b1bdd8" />
 
-* UC-03 Exibir informações dos candidatos
-<img width="451" height="338" alt="image" src="https://github.com/user-attachments/assets/cf14a036-5f42-4e0b-84cb-217e81ed1c50" />
+* UC-04 Cadastrar UEV para uma UEG
+<img width="464" height="549" alt="image" src="https://github.com/user-attachments/assets/47f54e0a-ec6e-438b-916f-479395e63506" />
 
-* UC-04 Cadastrar Eleitor
-<img width="461" height="403" alt="image" src="https://github.com/user-attachments/assets/aa0d1816-c3b6-4c68-b318-3f921836b94e" />
-
-* UC-05 Cadastrar Candidato
-<img width="368" height="317" alt="image" src="https://github.com/user-attachments/assets/4e1f1fa4-93c5-4e8b-996a-54ede57f26e4" />
-
-* UC-06 Cadastrar UEV para uma UEG
-<img width="444" height="379" alt="image" src="https://github.com/user-attachments/assets/415f090a-a972-4d62-8dc2-5bf983184a8e" />
-
-* UC-07 Gerenciar Eleições
-<img width="446" height="279" alt="image" src="https://github.com/user-attachments/assets/0b28143d-e59c-4ba9-982d-a5536a5db7a3" />
-
-* UC-08 Consultar os votos por UEV e UEG
-<img width="425" height="447" alt="image" src="https://github.com/user-attachments/assets/01150f85-5847-4b2c-93bb-807f3865b5cc" />
+* UC-05 Finalizar Eleição
+<img width="625" height="547" alt="image" src="https://github.com/user-attachments/assets/81a36a57-ab79-4577-a2b1-bdc9b7bfc647" />
