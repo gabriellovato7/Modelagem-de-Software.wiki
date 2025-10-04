@@ -23,37 +23,8 @@ Welcome to the Modelagem-de-Software wiki!
 
 * Validação de elegibilidade ou erros no sistema de votação.
 
-## UC-02 Enviar voto para UEV
 
-## Ator: Eleitor
-
-### Fluxo Principal
-
-* Recebe o voto do UC-01.
-
-* UEV valida e registra voto.
-
-* Envia voto para a UEV correspondente.
-
-### Fluxos secundários
-
-* Caso a UEV não esteja cadastrada, inclui UC-06 (Cadastrar UEV para UEG).
-
-## UC-03 Exibir informações dos candidatos
-
-## Ator: Urna
-
-### Fluxo Principal
-
-* Usuário solicita lista de candidatos.
-
-* Sistema exibe informações dos candidatos.
-
-### Fluxos secundários
-
-* Caso não existam candidatos cadastrados e/ou não tenha candidato correspondente ao número digitado, exibe mensagem de aviso.
-
-## UC-04 Cadastrar Eleitor
+## UC-02 Cadastrar Eleitor
 
 ## Ator: API de cadastro
 
@@ -73,7 +44,7 @@ Welcome to the Modelagem-de-Software wiki!
 
 * Nega cadastro caso haja dados inválidos ou incompletos.
 
-## UC-05 Cadastrar Candidato
+## UC-03 Cadastrar Candidato
 
 ## Ator: API de cadastro
 
@@ -91,7 +62,7 @@ Welcome to the Modelagem-de-Software wiki!
 
 * Rejeita caso candidato já esteja cadastrado em um cargo.
 
-## UC-06 Cadastrar a UEV para uma UEG
+## UC-04 Cadastrar a UEV para uma UEG
 
 ## Ator: Administrador
 
@@ -107,7 +78,7 @@ Welcome to the Modelagem-de-Software wiki!
 
 * UEV já cadastrada na mesma ou em outra EUG, erro no cadastro.
 
-## UC-07 Gerenciar as eleições
+## UC-07 Finalizar Eleição
 
 ## Ator: Administrador
 
