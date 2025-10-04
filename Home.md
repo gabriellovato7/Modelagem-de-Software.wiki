@@ -92,22 +92,6 @@ Welcome to the Modelagem-de-Software wiki!
 
 * Validações de datas e duplicidade de eleições.
 
-## UC-08 Consultar votos por UEV e UEG
-
-## Ator: Administrador
-
-### Fluxo principal
-
-* Administrador seleciona UEV ou UEG.
-
-* Sistema exibe votos consolidados.
-
-### Fluxos secundários
-
-* Caso não existam votos ou tenham inconsistências, exibe aviso.
-* UEv ainda não transmitiu votos, relatório incompleto
-
-
 
 # Diagrama de classes
 <img width="1285" height="955" alt="image" src="https://github.com/user-attachments/assets/4d89d8d9-bef3-4ebb-a690-b0ddf3951771" />
