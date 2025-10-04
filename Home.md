@@ -78,7 +78,7 @@ Welcome to the Modelagem-de-Software wiki!
 
 * UEV já cadastrada na mesma ou em outra EUG, erro no cadastro.
 
-## UC-07 Finalizar Eleição
+## UC-05 Finalizar Eleição
 
 ## Ator: Administrador
 
