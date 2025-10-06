@@ -141,4 +141,7 @@ Welcome to the Modelagem-de-Software wiki!
 
 <img width="962" height="540" alt="image" src="https://github.com/user-attachments/assets/3b705d93-86e2-4a63-b362-786c957d016e" />
 
+* Candidato
+
+<img width="762" height="286" alt="image" src="https://github.com/user-attachments/assets/cbfc3df3-571d-4d0a-a6ab-b7146a3fb2dd" />
 
