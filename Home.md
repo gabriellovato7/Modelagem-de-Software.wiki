@@ -113,3 +113,32 @@ Welcome to the Modelagem-de-Software wiki!
 
 * UC-05 Finalizar Eleição
 <img width="625" height="547" alt="image" src="https://github.com/user-attachments/assets/81a36a57-ab79-4577-a2b1-bdc9b7bfc647" />
+
+# Diagrama de Estados
+
+* UEg
+
+<img width="1616" height="532" alt="image" src="https://github.com/user-attachments/assets/c3b4fb9a-a87e-4836-9bf9-9d5153fc00bb" />
+
+* UEv
+
+<img width="1924" height="478" alt="image" src="https://github.com/user-attachments/assets/cb1e0ee8-10da-473b-8ace-57e307f86901" />
+
+* Eleição
+
+<img width="1552" height="340" alt="image" src="https://github.com/user-attachments/assets/6316ce2b-2a9f-4169-8238-5d0bb509ed1b" />
+
+* Eleitor
+
+<img width="1366" height="614" alt="image" src="https://github.com/user-attachments/assets/c09fe4c9-51bd-4455-97a6-4293359dee00" />
+
+* Voto
+
+<img width="1174" height="638" alt="image" src="https://github.com/user-attachments/assets/d0d4789a-6b4f-4ded-b73b-f323a666ff0d" />
+
+
+* Cargo
+
+<img width="962" height="540" alt="image" src="https://github.com/user-attachments/assets/3b705d93-86e2-4a63-b362-786c957d016e" />
+
+
