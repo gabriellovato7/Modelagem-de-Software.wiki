@@ -145,3 +145,17 @@ Welcome to the Modelagem-de-Software wiki!
 
 <img width="762" height="286" alt="image" src="https://github.com/user-attachments/assets/cbfc3df3-571d-4d0a-a6ab-b7146a3fb2dd" />
 
+# Diagrama de atividades
+
+* Votar
+
+<img width="680" height="1131" alt="image" src="https://github.com/user-attachments/assets/16adce02-cef7-4c1e-958f-e7aaefb9888a" />
+
+* Cadastrar eleitor
+
+<img width="661" height="1094" alt="image" src="https://github.com/user-attachments/assets/e5904cbc-276e-40c0-bfa8-3cb1e44149bd" />
+
+* Cadastrar candidato
+
+<img width="935" height="982" alt="image" src="https://github.com/user-attachments/assets/226ec55d-3fc8-4526-b851-107eb0b5238b" />
+
