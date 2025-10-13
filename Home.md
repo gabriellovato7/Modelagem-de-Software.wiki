@@ -158,3 +158,13 @@ Welcome to the Modelagem-de-Software wiki!
 * Cadastrar candidato
 
 <img width="1237" height="1111" alt="image" src="https://github.com/user-attachments/assets/d824630c-903f-49d9-aafb-6698762b58c7" />
+
+* Cadastrar UEV para UEG
+
+<img width="505" height="547" alt="image" src="https://github.com/user-attachments/assets/941767d6-fbcd-4f74-a4c0-2efd3ae6dbc4" />
+
+* Finalizar Eleição
+
+<img width="480" height="596" alt="image" src="https://github.com/user-attachments/assets/6251218d-24ed-4328-81a1-f60e683bdd63" />
+
+
