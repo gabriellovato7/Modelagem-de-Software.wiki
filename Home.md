@@ -149,13 +149,13 @@ Welcome to the Modelagem-de-Software wiki!
 
 * Votar
 
-<img width="680" height="1131" alt="image" src="https://github.com/user-attachments/assets/16adce02-cef7-4c1e-958f-e7aaefb9888a" />
+<img width="662" height="1136" alt="image" src="https://github.com/user-attachments/assets/a0d5b18a-0bf5-4ffc-910f-aa97fb9fae04" />
 
 * Cadastrar eleitor
 
-<img width="661" height="1094" alt="image" src="https://github.com/user-attachments/assets/e5904cbc-276e-40c0-bfa8-3cb1e44149bd" />
+<img width="584" height="1042" alt="image" src="https://github.com/user-attachments/assets/a1f3b3e1-0a6a-4f9f-b331-ae13d9ed02a4" />
 
 * Cadastrar candidato
 
-<img width="935" height="982" alt="image" src="https://github.com/user-attachments/assets/226ec55d-3fc8-4526-b851-107eb0b5238b" />
+<img width="1237" height="1111" alt="image" src="https://github.com/user-attachments/assets/d824630c-903f-49d9-aafb-6698762b58c7" />
 
