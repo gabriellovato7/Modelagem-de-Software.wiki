@@ -167,4 +167,7 @@ Welcome to the Modelagem-de-Software wiki!
 
 <img width="480" height="596" alt="image" src="https://github.com/user-attachments/assets/6251218d-24ed-4328-81a1-f60e683bdd63" />
 
+# Diagrama de Componentes
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/68b6ea3d-012d-4d15-bf18-a20bb3844026" />
 
